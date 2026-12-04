@@ -5,9 +5,9 @@ Official Scoop bucket for [Plumb](https://plumb-lang.sh) — a strict referee fo
 ## Install (Windows)
 
 ```powershell
-scoop bucket add sprajs https://github.com/sprajs/scoop-bucket
-scoop install sprajs/plumb
+scoop bucket add plumblang https://github.com/plumblang/scoop-bucket
+scoop install plumblang/plumb
 ```
 
 - Website: https://plumb-lang.sh
-- Repository: https://github.com/sprajs/plumb
+- Repository: https://github.com/plumblang/plumb
