@@ -1,32 +1,32 @@
 {
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "A strict referee for empirical and theoretical physics.",
   "homepage": "https://plumb-lang.sh",
   "license": "BSD-3-Clause",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sprajs/plumb/releases/download/v0.0.1/plumb-x86_64-pc-windows-msvc.zip",
-      "hash": "aa3743f595f03fa7b08aac05984aa922888225a4bd767901221a356caa15839d"
+      "url": "https://github.com/plumblang/plumb/releases/download/v0.1.0/plumb-x86_64-pc-windows-msvc.zip",
+      "hash": "3cefb399dcb678f05c16a35460ac9165bd087297fc0e3809570da30d3addec11"
     },
     "arm64": {
-      "url": "https://github.com/sprajs/plumb/releases/download/v0.0.1/plumb-aarch64-pc-windows-msvc.zip",
-      "hash": "a2f4dc8024983d86c3204d7edc535a77c68145647b349c581c0184e41f29aabf"
+      "url": "https://github.com/plumblang/plumb/releases/download/v0.1.0/plumb-aarch64-pc-windows-msvc.zip",
+      "hash": "c1df258854815f0eb5f0b8253829277b197d3b551ab6b4c4e9bfa14a7f7d9391"
     }
   },
   "bin": "plumb.exe",
   "checkver": {
-    "github": "https://github.com/sprajs/plumb"
+    "github": "https://github.com/plumblang/plumb"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/sprajs/plumb/releases/download/v$version/plumb-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/plumblang/plumb/releases/download/v$version/plumb-x86_64-pc-windows-msvc.zip",
         "hash": {
           "url": "$url.sha256"
         }
       },
       "arm64": {
-        "url": "https://github.com/sprajs/plumb/releases/download/v$version/plumb-aarch64-pc-windows-msvc.zip",
+        "url": "https://github.com/plumblang/plumb/releases/download/v$version/plumb-aarch64-pc-windows-msvc.zip",
         "hash": {
           "url": "$url.sha256"
         }
